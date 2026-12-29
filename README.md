@@ -8,15 +8,13 @@
 
 ## Overview
 
-Yalla Mobility is a smart transportation platform built to address uncertainty in public transportation. It connects passengers, drivers and transportation operators through a unified, real-time system, enabling informed travel decisions and centralised fleet monitoring.
+Yalla Mobility is a smart transportation platform designed to address uncertainty in public transportation. It connects passengers, drivers and transport operators through an integrated system, providing real-time vehicle information and centralised fleet monitoring.
 
 ## The Problem
 
-Passengers often lack reliable information about bus locations, arrival times and available capacity. Transportation operators also need a centralised view of their vehicles, drivers and routes.
+Passengers often lack reliable information about bus locations, estimated arrival times and available capacity. Transportation operators also need a centralised view of their vehicles, drivers and routes.
 
 ## The Solution
-
-Yalla Mobility brings these capabilities together through three interconnected interfaces:
 
 | Component | Purpose |
 |---|---|
@@ -36,20 +34,45 @@ flowchart LR
 ## Core Features
 
 ### Passenger Application
+
 - Real-time bus locations on an interactive map
 - Live passenger occupancy information
 - Estimated arrival times
 - Proximity notifications for approaching buses
 
 ### Driver Application
+
 - Continuous GPS location sharing
 - Passenger occupancy updates
 - Route-related operational information
 
 ### Administration Dashboard
+
 - Bus, driver and route management
 - Real-time fleet visualisation
 - Operational reports and statistics
+
+## Product Screenshots
+
+### Mobile Application Interfaces
+
+| Role Selection | Paths and Routes | Passenger Information |
+|:---:|:---:|:---:|
+| <img src="screenshots/Defining%20the%20role.jpg" width="220" alt="Role selection"> | <img src="screenshots/Defining%20paths%20and%20lines.jpg" width="220" alt="Route selection"> | <img src="screenshots/Display%20full%20details%20to%20the%20user.jpg" width="220" alt="Passenger information"> |
+
+| Driver Dashboard | Details | Evaluation |
+|:---:|:---:|:---:|
+| <img src="screenshots/Driver%27s%20dashboard.jpg" width="220" alt="Driver dashboard"> | <img src="screenshots/Show%20details.jpg" width="220" alt="Details"> | <img src="screenshots/Evaluation.jpg" width="220" alt="Evaluation"> |
+
+### Administration Dashboard
+
+![Administration dashboard overview](screenshots/dashboard_1.png)
+
+![Administration dashboard details](screenshots/dashboard_2.png)
+
+### Trip History
+
+<img src="screenshots/Trip%20Logs.jpg" width="300" alt="Trip logs">
 
 ## Technology Stack
 
@@ -57,19 +80,26 @@ flowchart LR
 |---|---|
 | Flutter | Mobile application development |
 | Firebase | Shared data and real-time synchronisation |
-| GPS & Geolocation | Location tracking |
+| GPS & Geolocation | Vehicle location tracking |
 | Interactive Maps | Visualising vehicles and transport information |
 | Web Dashboard | Administrative and operational interfaces |
 
 ## Engineering Focus
 
-This project demonstrates practical experience in mobile development, real-time systems, location-based services, system integration and the design of multiple user interfaces around a shared data model.
+Yalla Mobility demonstrates practical experience in:
+
+- Mobile application development
+- Real-time data synchronisation
+- Location-based services
+- Systems integration
+- Multi-role application design
+- Operational data visualisation
 
 ## Project Status
 
-Functional prototype. The current implementation demonstrates the core transportation workflow. Further testing and production-readiness improvements are planned.
+**Functional prototype.** The current implementation demonstrates the core transportation workflow. Further testing and production-readiness improvements are planned.
 
-This repository documents the project for portfolio purposes. The application source code is not publicly distributed.
+This repository is a technical portfolio case study. The application source code is not publicly distributed.
 
 ## Contributors
 
@@ -78,4 +108,4 @@ This repository documents the project for portfolio purposes. The application so
 
 ## Contact
 
-For questions or collaboration, connect with me on [LinkedIn](https://www.linkedin.com/in/hamza-alfaouri-682895290).
+Connect with me on [LinkedIn](https://www.linkedin.com/in/hamza-alfaouri-682895290).
