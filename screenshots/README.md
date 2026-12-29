@@ -1,0 +1,1 @@
+# Yalla Mobility application screenshots
